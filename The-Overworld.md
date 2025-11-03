@@ -220,4 +220,158 @@ The **Overworld** is a richly detailed and dynamic, each biome features its own 
 
 ## Mobs
 
+**Chicken**  
+- **Spawn:** Plains, forests, jungles, villages  
+- **Taming/Breeding:** Breedable with seeds  
+- **Behavior:** Passive  
+- **Abilities:** Lays eggs  
+- **Variants:** Amber, Bronzed, Gold Crested, Midnight, Skewbald, Stormy, Skeleton (Nether), Duck (rare)
+
+**Cow**  
+- **Spawn:** Plains, forests  
+- **Taming/Breeding:** Breedable with wheat  
+- **Behavior:** Passive  
+- **Abilities:** Can be milked  
+- **Variants:** Ashen, Cream, Cookie, Dairy, Pinto, Sunset, Umbra, Wooly, Albino (rare, taigas)
+
+**Cat**  
+- **Spawn:** Villages, Overworld  
+- **Taming/Breeding:** Tameable with fish; breedable  
+- **Behavior:** Passive  
+- **Abilities:** Scares away creepers  
+- **Variants:** Gray Tabby, Doug, Handsome, Tortoiseshell
+
+**Dragonfly**  
+- **Spawn:** Over rivers  
+- **Taming/Breeding:** Tameable with spider eyes  
+- **Behavior:** Passive  
+- **Abilities:** Can wear dragonfly armour crafted with three ingots diagonally  
+- **Variants:** None
+
+**Dumbo Octopus**  
+- **Spawn:** Deep oceans  
+- **Taming/Breeding:** Can be picked up with a bucket  
+- **Behavior:** Passive  
+- **Abilities:** Grants bubble helmet to nearby drowning players  
+- **Variants:** None
+
+**Ferret**  
+- **Spawn:** Plains and forests  
+- **Taming/Breeding:** Tameable with raw rabbit  
+- **Behavior:** Neutral until tamed  
+- **Abilities:** Hunts chickens and rabbits; digs for loot after being fed raw chicken (5-minute cooldown)  
+- **Variants:** None
+
+**Jumping Spider**  
+- **Spawn:** Overworld  
+- **Taming/Breeding:** Tameable with dragonfly wings  
+- **Behavior:** Neutral when tamed  
+- **Abilities:** Protects player; drops jumping spider silk for silk leash and silk grappling hook  
+- **Variants:** None
+
+**Koi Fish**  
+- **Spawn:** Rivers  
+- **Taming/Breeding:** Can be picked up with a bucket  
+- **Behavior:** Passive  
+- **Abilities:** Groups of koi grant player Luck  
+- **Variants:** None
+
+**Leaf Insect**  
+- **Spawn:** Forests  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Passive  
+- **Abilities:** Dances to music  
+- **Variants:** None
+
+**Otter**  
+- **Spawn:** Rivers  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Passive  
+- **Abilities:** Opens clams for pearls; pearls used to craft pearl necklace  
+- **Variants:** None
+
+**Pig**  
+- **Spawn:** Plains, forests  
+- **Taming/Breeding:** Breedable with carrots, potatoes, or beetroots  
+- **Behavior:** Passive  
+- **Abilities:** Can be ridden with a saddle  
+- **Variants:** Mottled, Piebald, Pink Footed, Sooty, Spotted (all can be muddy)
+
+**Red Panda**  
+- **Spawn:** Jungles  
+- **Taming/Breeding:** Tameable with sweet berries; breedable with bamboo  
+- **Behavior:** Passive  
+- **Abilities:** Sleeps during the day; scares away most aggressive neutral mobs  
+- **Variants:** None
+
+**Sea Bunny**  
+- **Spawn:** Oceans  
+- **Taming/Breeding:** Can be picked up with a bucket  
+- **Behavior:** Passive  
+- **Abilities:** Can be milked with glass bottles for sea bunny slime, used to craft slime blocks  
+- **Variants:** None
+
+**Sheep**  
+- **Spawn:** Plains, forests  
+- **Taming/Breeding:** Breedable with wheat  
+- **Behavior:** Passive  
+- **Abilities:** Can be sheared for wool  
+- **Variants:** Fuzzy, Patched, Rocky, Inky, Long-nosed (all can have horns)
+
+**Shima Enaga**  
+- **Spawn:** Snowy biomes  
+- **Taming/Breeding:** Tameable with seeds  
+- **Behavior:** Passive  
+- **Abilities:** None  
+- **Variants:** None
+
+**Skeleton**  
+- **Spawn:** Overworld at night or in dark areas; Nether (special variant)  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Hostile  
+- **Abilities:** Shoots arrows  
+- **Variants:** Dungeons-style, Weathered, Sandy (deserts), Mossy (jungles, swamps, lush caves)
+
+**Spider**  
+- **Spawn:** Overworld at night or in dark areas  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Hostile  
+- **Abilities:** Climbs walls, attacks player  
+- **Variants:** Brown, Tarantula, Black Widow, Bone (rare)
+
+**Wolf**  
+- **Spawn:** Forests, taigas, and other wolf-friendly biomes  
+- **Taming/Breeding:** Tameable with bones; breedable  
+- **Behavior:** Neutral until attacked or tamed  
+- **Abilities:** Protects player when tamed  
+- **Variants:** All default 1.20.5 types, Basenji (Jupiter + Golden Retriever, or Rusty + Ashen), French Bulldog (Husky + Golden Retriever, or Rusty + Golden Retriever), German Shepherd (Jupiter + Husky, or Woods + Chestnut), Golden Retriever (Jupiter + Pale, or Rusty + Pale), Husky (Black + Ashen, or Snowy + Ashen), Jupiter (Rusty + Woods, or Striped + Woods)
+
+**Zombie**  
+- **Spawn:** Overworld at night or in dark areas  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Hostile  
+- **Abilities:** Pursues and attacks players  
+- **Variants:** Steve, Alex, Ari, Efe, Kai, Makena, Noor, Sunny, Zuri
+
+**Duck**  
+- **Spawn:** Rivers and swamps 
+- **Taming/Breeding:** Breedable with seeds tameable with fish.
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Lays eggs and drops feathers similar to chickens  
+  - When tamed, can catch fish and treasures  
+- **Variants:** None
+
+**Goose**  
+- **Spawn:** Rivers
+- **Taming/Breeding:** Breedable with seeds, tameable with kelp or seagrass 
+- **Behavior:** Neutral; defends itself and allies when attacked  
+- **Abilities:**  
+  - Attacks alongside player and defends against monsters  
+  - Can be commanded to sit and equipped with weapons when tamed  
+  - Fights in groups when provoked but forgives when fed   
+- **Variants:** None
+
+
+
 
