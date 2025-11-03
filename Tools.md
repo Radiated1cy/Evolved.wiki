@@ -1,0 +1,16 @@
+# Tools
+There are several types of tools and changes to vanilla tools.
+
+### Elytras:
+Elytras are in line with other transport systems in Minecraft while expanding on their capabilities.
+
+Updrafts
+* Players may crouch on a campfire with an Elytra equipped for one second to launch vertically into the air when released. They're also boosted upward while flying over a campfire.
+
+Firework Contrails
+* Fireworks may no longer be used for speed boosts - they instead leaving a lingering trail, purely for cosmetic purposes.
+
+Campfire Stacking
+* Campfire smoke travels higher depending on how many other campfires are adjacent to the source campfire.
+
+Elytras have their own special enchants, see in the enchanting page.
