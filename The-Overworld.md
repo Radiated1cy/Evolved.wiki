@@ -461,6 +461,181 @@ The **Overworld** is a richly detailed and dynamic, each biome features its own 
 - **Abilities:** Lays eggs on sand; baby turtles drop scutes  
 - **Variants:** None
 
+**Horse**  
+- **Spawn:** Plains and savanna biomes, usually in groups  
+- **Taming/Breeding:** Tameable by riding until hearts appear; breedable with golden apples or golden carrots  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Can be saddled and ridden  
+  - Can wear horse armor  
+  - Stats (health, speed, jump height) vary per horse  
+  - Comes in 35 color and pattern variants  
+- **Variants:** Multiple colors and markings
+
+**Donkey**  
+- **Spawn:** Plains (1–4 per group), savanna (1 per group), and meadows  
+- **Taming/Breeding:** Tameable by riding; breedable with golden apples or golden carrots  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Can be saddled and ridden  
+  - Can be equipped with a chest (up to 15 inventory slots)  
+  - Cannot wear horse armor  
+  - Stats are consistent among donkeys  
+- **Variants:** None
+
+**Mule**  
+- **Spawn:** Cannot spawn naturally; obtained by breeding a horse and a donkey  
+- **Taming/Breeding:** Tameable by riding; cannot breed  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Can be saddled and ridden  
+  - Can be equipped with a chest (up to 15 inventory slots)  
+  - Cannot wear horse armor  
+  - Stats are a mix of horse and donkey parents  
+- **Variants:** None
+
+**Camel**  
+- **Spawn:** Desert villages (one per village)  
+- **Taming/Breeding:** Already tame; breedable with cactus  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Can be saddled and ridden by two players  
+  - Immune to cactus damage  
+  - Can step over 1.5-block-high obstacles  
+  - Sometimes sits and refuses to move  
+- **Variants:** None
+
+**Villager**  
+- **Spawn:** Villages, naturally generated  
+- **Taming/Breeding:** Cannot be tamed; breedable by providing beds and food (bread, carrots, potatoes, or beetroots)  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Can take on professions depending on job site blocks  
+  - Trade with players  
+  - Can summon an Iron Golem if threatened  
+- **Variants:** Multiple professions and biome-based appearances
+
+**Wandering Trader**  
+- **Spawn:** Randomly near the player in the overworld  
+- **Taming/Breeding:** Cannot be tamed or bred  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Offers random trades  
+  - Accompanied by two leashed trader llamas  
+  - Disappears after a few in-game days  
+- **Variants:** None
+
+**Iron Golem**  
+- **Spawn:** Villages (naturally or player-built)  
+- **Taming/Breeding:** Cannot be tamed or bred  
+- **Behavior:** Neutral (attacks hostile mobs)  
+- **Abilities:**  
+  - Protects villagers  
+  - Attacks hostile mobs  
+  - Can be repaired with iron ingots  
+- **Variants:** None
+
+**Snow Golem**  
+- **Spawn:** Created by player (placing two snow blocks and a carved pumpkin)  
+- **Taming/Breeding:** Cannot be tamed or bred  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Throws snowballs at hostile mobs  
+  - Leaves a trail of snow  
+- **Variants:** None
+
+**Llama**  
+- **Spawn:** Windswept hills, savanna plateaus, and with wandering traders  
+- **Taming/Breeding:** Tameable by riding; breedable with hay bales  
+- **Behavior:** Neutral  
+- **Abilities:**  
+  - Can be equipped with a carpet and chest  
+  - Forms caravans  
+  - Spits at attackers  
+- **Variants:** Four color variants
+
+**Bee**  
+- **Spawn:** Near bee nests in plains, sunflower plains, and flower forests  
+- **Taming/Breeding:** Breedable with flowers  
+- **Behavior:** Neutral  
+- **Abilities:**  
+  - Pollinates crops  
+  - Produces honey  
+  - Attacks when provoked  
+- **Variants:** None
+
+**Cat**  
+- **Spawn:** Villages, swamp huts  
+- **Taming/Breeding:** Tameable with raw fish; breedable with raw fish  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Scares away creepers and phantoms  
+  - Sits on beds and chests  
+- **Variants:** Eleven skin variants
+
+**Parrot**  
+- **Spawn:** Jungle biomes  
+- **Taming/Breeding:** Tameable with seeds; cannot breed  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Mimics sounds of nearby hostile mobs  
+  - Can perch on player’s shoulder  
+- **Variants:** Five color variants
+
+**Rabbit**  
+- **Spawn:** Various biomes (plains, deserts, snowy tundra, etc.)  
+- **Taming/Breeding:** Breedable with carrots, dandelions, or golden carrots  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Jumps high  
+  - Drops rabbit hide and meat  
+- **Variants:** Six natural color variants
+
+**Fox**  
+- **Spawn:** Taiga, giant tree taiga, snowy taiga  
+- **Taming/Breeding:** Breedable with sweet berries or glow berries  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Picks up and carries items  
+  - Trusts player if bred  
+- **Variants:** Red and snowy
+
+**Goat**  
+- **Spawn:** Windswept hills, snowy slopes, jagged peaks  
+- **Taming/Breeding:** Breedable with wheat  
+- **Behavior:** Neutral  
+- **Abilities:**  
+  - Rams mobs and players  
+  - Can jump high  
+- **Variants:** Screaming
+
+**Ocelot**  
+- **Spawn:** Jungle biomes  
+- **Taming/Breeding:** Cannot be tamed (trust can be gained with fish); breedable with raw fish  
+- **Behavior:** Shy  
+- **Abilities:**  
+  - Scares away creepers  
+- **Variants:** None
+
+**Panda**  
+- **Spawn:** Bamboo jungles  
+- **Taming/Breeding:** Breedable with bamboo  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Rolls and sits  
+  - Has multiple personalities (normal, lazy, playful, worried, aggressive, weak, brown)  
+- **Variants:** Seven personality types
+
+**Mooshroom**  
+- **Spawn:** Mushroom fields  
+- **Taming/Breeding:** Breedable with wheat  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Can be milked for mushroom stew  
+  - Turns into cow when sheared  
+- **Variants:** Red and brown
+
+
 
 
 
