@@ -1,6 +1,12 @@
 # Tools
 There are several types of tools and changes to vanilla tools.
 
+### Totem of freezing
+A totem that triggers on low health, freezes nearby attackers.
+
+### Totem of illusion
+A totem that triggers on low health, makes the player invisible and creates clones of the player.
+
 ### Wildfire Crown
 Wildfire crown is a helmet that is obtained by killing a wildfire and using the crown shards to create the crown.
 
