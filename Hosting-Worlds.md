@@ -12,13 +12,6 @@ This is ideal for players who want a **quick and easy way to play with friends**
 
 ---
 
-### Why Use It
-- Players can join without paying for or managing a full server  
-- No need for **port forwarding** or additional hosting services  
-- Perfect for **small groups** who want to play together easily
-
----
-
 ### How to Use It
 1. Add your friend via the **friend screen** in the multiplayer menu  
 2. Create a world and **click "Open to Friends"** in-game  
