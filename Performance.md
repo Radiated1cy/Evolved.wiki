@@ -1,6 +1,6 @@
 # Guide for performance:
 
-This guide will help you potentially figure out the cause of low performance.
+This guide will help you potentially figure out the cause of low performance, and fix it.
 
 # **Minimum Requirements:**
 - OS - Windows 10 64-bit (1909 or newer)
