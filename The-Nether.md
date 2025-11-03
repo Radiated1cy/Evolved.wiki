@@ -120,7 +120,7 @@ The **Warped Forest** is a mysterious, teal-colored biome that is safer than mos
 
 ---
 
-## Basalt Deltas *(Vanilla)*
+## Basalt Deltas
 
 The **Basalt Deltas** are rugged, volcanic biomes with dangerous terrain and ash-filled air.
 
