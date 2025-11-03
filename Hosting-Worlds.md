@@ -1,25 +1,36 @@
-# Hosting worlds
- 
-You can turn a local single-player world into a joinable multiplayer game without needing to set up a dedicated server or deal with complicated port forwarding. This is optimal for those who want a quick way to play with friends.
+# Hosting Worlds
 
-### Key features  
-- Add people as friends through the multiplayer screen
-- Host your world directly from your game session—invite friends easily. 
-- If direct connection (UPnP) fails, theres a proxy fallback so others can still join. 
+The **World Host** mod allows you to turn a **local single-player world** into a joinable **multiplayer game** without setting up a dedicated server or dealing with port forwarding.  
+This is ideal for players who want a **quick and easy way to play with friends**.
 
-### Why use it
-- Players can join without you paying for or managing a full server.  
-- No need for port forwarding or additional hosting services.  
-- Great for small groups where you want to play together easily.
+---
 
-### How to use it  
-1. Add your friend as friend through the friend screen found in multiplayer.
-2. Create a world and click open to friends in game.
-3. You should appear in the friends tab of multiplayer, if not you can use /worldhost to get the ip for them to connect to.
-4. If direct connection doesn’t work, the mod will use its proxy system so players still can connect.
+### Key Features
+- Add friends directly through the **multiplayer screen**  
+- Host your world **directly from your game session** and invite friends easily  
+- If **direct connection (UPnP)** fails, the mod provides a **proxy fallback**, allowing others to join
 
-### Important Notes  
-- Even though the mod handles connection automatically, performance (latency, ping) can still depend on the host’s network and players’ locations.
-- Make sure the host keeps their game open while friends are connected.  
-- The host should have more than 8gb of ram allocated so the server lags less.
+---
+
+### Why Use It
+- Players can join without paying for or managing a full server  
+- No need for **port forwarding** or additional hosting services  
+- Perfect for **small groups** who want to play together easily
+
+---
+
+### How to Use It
+1. Add your friend via the **friend screen** in the multiplayer menu  
+2. Create a world and **click "Open to Friends"** in-game  
+3. You should appear in the **Friends tab** of multiplayer.  
+   - If not, use the command `/worldhost` to get the **IP address** for friends to connect  
+4. If a direct connection fails, the mod will **automatically use the proxy system** to allow connections
+
+---
+
+### Important Notes
+- Even though the mod handles connections automatically, **performance** (latency, ping) may depend on the host’s network and player locations  
+- Ensure the **host keeps their game open** while friends are connected  
+- The host should have **more than 8GB of RAM allocated** to reduce server lag
+
 
