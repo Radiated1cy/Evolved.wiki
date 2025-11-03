@@ -5,6 +5,19 @@ They can be accessed through the **Accessory Menu**, which is opened using the *
 
 ---
 
+### Inventory
+
+<img width="479" height="414" alt="Screenshot 2025-11-03 at 9 57 22 AM" src="https://github.com/user-attachments/assets/c5b946c3-e09d-4563-9511-e76919d3b6e0" />
+
+---
+
+### Accessories Screen
+
+<img width="434" height="319" alt="Screenshot 2025-11-03 at 9 57 29 AM" src="https://github.com/user-attachments/assets/495b3b2f-a3ea-4086-aa9f-b07824f44468" />
+
+
+---
+
 ### List of Accessories
 
 **Elytras**  
