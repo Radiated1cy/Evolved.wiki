@@ -18,5 +18,5 @@
 
 ### Mobs
 * [Passive]
-* [Neutral]
-* [Hostile]
+* [Neutral](https://github.com/Radiated1cy/Evolved/wiki/Neutral-Mobs)
+* [Hostile](https://github.com/Radiated1cy/Evolved/wiki/Hostile-Mobs)
