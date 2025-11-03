@@ -17,6 +17,7 @@ The **End Highlands** and **End Midlands** comprise most of the End’s terrain.
 - **End Cities** 
 - **End Gateways** 
 - **Large End Gateways** 
+- **End Shipwreck**
 
 ### Mobs
 
