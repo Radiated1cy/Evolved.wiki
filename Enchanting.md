@@ -1,128 +1,143 @@
 # Enchanting System
 
-The enchant system includes 41 unique and fun enchants.
+The enchanting system includes **41 unique and fun enchantments**.
 
-Most vanilla enchants no longer exist. Makes choosing your enchantments more fun and engaging by replacing many of the stat change enchantments with enchantments that grant the player unique abilities.
+Most vanilla enchantments no longer exist. This makes choosing enchantments more fun and engaging by replacing many simple stat-based enchantments with ones that grant the player **unique abilities**.
 
-### Enchant Table
+---
 
-The enchanting table has no RNG involved in enchanting, you choose the enchantments you wish to have. As seen below:
-![alt](https://snapper.spiritstudios.dev/img/7390922120777170969/raw)
+## Enchanting Table
 
-Enchanting Tables require Bookshelves with Enchanted Books in them to access their enchantments. The position of the Bookshelves is no longer strict. By default, a 10 block radius around the table, allowing for much more creative library building.
+The enchanting table has **no RNG** you directly choose the enchantments you want.
 
-Enchanting items has a amethyst cost instead of lapis.
+![Enchant Table](https://snapper.spiritstudios.dev/img/7390922120777170969/raw)
 
-Enchantments can be transferred off of enchanted items and onto books using a grindstone.
+Enchanting tables require **Bookshelves with Enchanted Books** in them to access their enchantments.  
+The position of bookshelves is a **10-block radius** around the table, allowing for much more creative library designs.
 
-Enchanted Books cannot be applied to tools in an anvil.
+Enchanting items now costs **Amethyst** instead of Lapis.
 
-Enchantments now appear as "locked" in the enchantment table, until it's corresponding enchanted book is placed in a nearby Bookshelf.
+Enchantments can be **transferred off enchanted items** and **onto books** using a grindstone.  
+**Enchanted Books cannot be applied** to tools in an anvil.
 
-![alt](https://snapper.spiritstudios.dev/img/7390922241178861594/raw)
+Enchantments appear as **“locked”** in the enchanting table until their corresponding **Enchanted Book** is placed in a nearby bookshelf.
 
-### List of enchants
+![Enchant Table Bookshelves](https://snapper.spiritstudios.dev/img/7390922241178861594/raw)
 
-**Helmet Enchantments:**
-* Assimilation: Automatically consumes food when you're hungry, prioritizing off hand. Food and drinks are consumed faster.
-* Perception: Increases visibility in the dark and causes mobs to be seen through walls.
-* Veil: Decreases monster detection range and hides your name behind walls.
+---
 
-**Chestplate Enchantments:**
-* Adrenaline: Increases movement speed and reduces damage taken proportional to missing health.
-* Amphibious: Increases underwater mining and movement speed. Decreases air consumption underwater and time spent on fire. Immediately extinguishes you and allows usage of Riptide for some time after leaving water.
-* Strafe: Pressing Left Shift (configurable) launches you in your movement direction.
-* Wardenspine: Harms and blinds attackers and greatly decreases damage taken from behind.
+## List of Enchantments
 
-**Leggings Enchantments:**
-* Dash: Pressing Left Control (configurable) in the air launches you forward.
-* Gale: Allows you to jump more times in the air. Holding Space (configurable) allows you to briefly glide.
-* Slide: Holding Left Control (configurable) while grounded causes you to slide constantly. Pressing Left Control (configurable) in the air causes you to slam towards the ground, knocking back mobs and negating fall damage.
+### Helmet Enchantments
+- **Assimilation:** Automatically consumes food when you're hungry, prioritizing the off-hand. Food and drinks are consumed faster.  
+- **Perception:** Increases visibility in the dark and allows mobs to be seen through walls.  
+- **Veil:** Decreases monster detection range and hides your name behind walls.
 
-**Boots Enchantments:**
-* Buoy: Causes you to walk on fluids, descending via sneaking. Holding jump while submerged rapidly propels you upwards. Prevents floating. Grants a speed boost for some time after leaving water.
-* Bouncy: Negates fall damage. Launches you upwards upon landing while not sneaking. Sneaking while grounded will charge a super jump.
-* Sticky: Allows sliding down and jumping off walls. Leaves a trail of honey where you walk that slows mobs.
-* Skates: Increases velocity and slipperiness on ice. 
+### Chestplate Enchantments
+- **Adrenaline:** Increases movement speed and reduces damage taken proportional to missing health.  
+- **Amphibious:** Increases underwater mining and movement speed. Decreases air consumption underwater and time spent on fire. Immediately extinguishes you and allows usage of Riptide for a short time after leaving water.  
+- **Strafe:** Pressing **Left Shift** (configurable) launches you in your movement direction.  
+- **Wardenspine:** Harms and blinds attackers and greatly decreases damage taken from behind.
 
-**Elytra Enchantments:**
-* Smokestack: Allows the player to store boosts while crouching on campfires, consuming them with the jump key while flying for a burst of speed.
-* Cloudskipper: Horizontal drag is reduced depending on the player's altitude, allowing them to glide for much longer and at much higher speeds while above the cloud layer.
-* Rebound: Holding jump button while gliding will rebound you into the air.
+### Leggings Enchantments
+- **Dash:** Pressing **Left Control** (configurable) in the air launches you forward.  
+- **Gale:** Allows you to jump multiple times in the air. Holding **Space** (configurable) allows you to briefly glide.  
+- **Slide:** Holding **Left Control** (configurable) while grounded causes you to slide continuously. Pressing **Left Control** in the air causes you to slam toward the ground, knocking back mobs and negating fall damage.
 
-**Sword Enchantments:**
-* Berserk: Increases damage dealt proportional to missing health.
-* Frostbite: Freezes attacked mobs. When killed, turns them into ice statues that can be moved or shattered, launching ice shards that freeze other mobs.
+### Boots Enchantments
+- **Buoy:** Lets you walk on fluids. Sneak to descend. Holding jump while submerged propels you upward rapidly. Grants a speed boost for some time after leaving water.  
+- **Bouncy:** Negates fall damage. Launches you upward upon landing while not sneaking. Sneaking while grounded charges a super jump.  
+- **Sticky:** Allows sliding down and jumping off walls. Leaves a trail of honey that slows mobs.  
+- **Skates:** Increases speed and slipperiness on ice.
 
-**Bow Enchantments:**
-* Chaos: Gives arrows a random negative potion effect, or positive if sneaking.
-* Delay: Arrows will pause after shooting, building up damage over time. Can be launched prematurely by punching, and additionally redirected by sneaking.
-* Phasing: Causes arrows to have no gravity and phase through blocks, upon which they regain gravity.
+### Elytra Enchantments
+- **Smokestack:** Lets you store boosts while crouching on campfires. Use the jump key while flying to release them for a burst of speed.  
+- **Cloudskipper:** Reduces horizontal drag based on altitude, allowing much longer and faster gliding above the cloud layer.  
+- **Rebound:** Holding the jump button while gliding rebounds you into the air.
 
-**Crossbow Enchantments:**
-* Brimstone: Fires a piercing laser that ignores armor and increases damage with charge and distance. Costs health to fire.
-* Scatter: Allows Amethyst Shards to be loaded which explode into a burst of projectiles.
-* Torch: Allows rapid loading of Torches that ignite shot mobs. Torches that land on a block will be placed if fired while sneaking. The Crossbow can only load Torches.
+### Sword Enchantments
+- **Berserk:** Increases damage dealt proportional to missing health.  
+- **Frostbite:** Freezes attacked mobs. When killed, frozen mobs turn into ice statues that can be moved or shattered, launching ice shards that freeze others.
 
-**Trident Enchantments:**
-* Leech: Regenerates health when dealing damage. Thrown Tridents will temporarily stick to mobs and deal damage.
-* Warp: Teleports you to the location of the Trident if it didn't hit a mob.
-* Channeling: Strikes lightning on target during rain or thunder.
+### Bow Enchantments
+- **Chaos:** Gives arrows a random negative potion effect, or a positive one if sneaking.  
+- **Delay:** Arrows pause after shooting and build up damage over time. They can be launched early by punching or redirected by sneaking.  
+- **Phasing:** Arrows have no gravity and phase through blocks before regaining gravity.
 
-**Mace Enchantments:**
-* Meteor: Causes smash attacks to ignite attacked mobs and pull them down. Allows charging to launch you upwards, damaging and igniting nearby mobs.
-* Thunderstruck: Direct attacks chain to nearby mobs. Allows charging to launch you forward and briefly float. Punching while floating causes you to dash forward and smash into the ground.
-* Wind burst: Causes smash attacks to launch you upwards. Using launches a wind charge.
+### Crossbow Enchantments
+- **Brimstone:** Fires a piercing laser that ignores armor and increases damage with charge and distance. Costs health to fire.  
+- **Scatter:** Allows **Amethyst Shards** to be loaded, which explode into bursts of projectiles.  
+- **Torch:** Allows rapid loading of torches that ignite mobs. Torches shot while sneaking are placed on blocks.
 
-**Mining Tool Enchantments:**
-* Molten: Smelts mined blocks. Disabled while sneaking.
-* Displace: Breaks effective blocks in a 3x3 area. Excludes ores. Teleports targets randomly on hit.
-* Silk Touch: Causes certain blocks to drop themselves.
+### Trident Enchantments
+- **Leech:** Regenerates health when dealing damage. Thrown tridents stick to mobs temporarily and deal continuous damage.  
+- **Warp:** Teleports you to the trident’s location if it didn’t hit a mob.  
+- **Channeling:** Strikes lightning on the target during rain or thunder.
 
-**Pickaxe Enchantments:**
-* Extracting: Extracts materials from connected ores, leaving the stone behind. Disabled while sneaking.
+### Mace Enchantments
+- **Meteor:** Smash attacks ignite mobs and pull them down. Charging launches you upward, damaging and igniting nearby mobs.  
+- **Thunderstruck:** Direct attacks chain lightning to nearby mobs. Charging launches you forward and allows brief floating. Punching while floating makes you dash forward and smash into the ground.  
+- **Wind Burst:** Smash attacks launch you upward. Using it releases a wind charge.
 
-**Axe Enchantments:**
-* Beheading: Slain mobs and players have a chance to drop their head.
-* Lumberjack: Connected logs will also be destroyed. Disabled while sneaking.
+### Mining Tool Enchantments
+- **Molten:** Smelts mined blocks. Disabled while sneaking.  
+- **Displace:** Breaks effective blocks in a 3x3 area (excluding ores). Teleports hit targets randomly.  
+- **Silk Touch:** Causes certain blocks to drop themselves.
 
-**Shovel Enchantments:**
-* Bury: Using on a mob will bury it if the ground below is soft enough.
-* Scooping: Deals extra damage and increases mob loot drops.
+### Pickaxe Enchantments
+- **Extracting:** Extracts materials from connected ores, leaving stone behind. Disabled while sneaking.
 
-**Hoe Enchantments:**
-* Apex: Deals extra damage. Attacking from a distance always results in a critical hit.
+### Axe Enchantments
+- **Beheading:** Slain mobs and players have a chance to drop their head.  
+- **Lumberjack:** Connected logs are destroyed together. Disabled while sneaking.
 
-**Fishing Rod Enchantments:**
-* Disarm: Steals or disables a latched entity's held item.
-* Grapple: Allows the Fishing Bobber to latch onto blocks. Launches you towards that block upon release. Reels in entities with more strength.
+### Shovel Enchantments
+- **Bury:** Using on a mob buries it if the ground below is soft enough.  
+- **Scooping:** Deals extra damage and increases mob loot drops.
 
-**Goat Horn Enchantments:**
-* Shriek: Lets out a sonically-charged shriek. Spreads skulk on kill.
-* Return: Teleport back to a previously set location after 3 seconds. Interrupted by movement or damage taken. Use while crouching to set location.
+### Hoe Enchantments
+- **Apex:** Deals extra damage. Attacks from a distance always crit.
 
-### Various types of Enchanted Books are guaranteed to spawn in specific structures.
-* Helmet Enchantments - Nether Fortresses
-* Chestplate Enchantments - Trial Chambers
-* Leggings Enchantments - Ancient Cities
-* Boots Enchantments - Desert Pyramids
-* Sword Enchantments - Dungeons
-* Bow Enchantments - Jungle Pyramids
-* Crossbow Enchantments - Pillager Outposts
-* Trident Enchantments - Ocean Ruins
-* Mace Enchantments - Trial Chambers (Ominous Vault)
-* Mining Tool Enchantments - Ruined Portals
-* Pickaxe Enchantments - Mineshafts
-* Axe Enchantments - Bastions
-* Shovel Enchantments - Buried Treasure Chests
-* Hoe Enchantments - Village Houses
-* Fishing Rod Enchantments - Shipwrecks
+### Fishing Rod Enchantments
+- **Disarm:** Steals or disables a latched entity's held item.  
+- **Grapple:** Hooks onto blocks, pulling you toward them on release. Reels in entities more strongly.
 
-### Other things
-* Bookshelves are renamed to decorative bookshelves, while chiseled bookshelves are now just bookshelves.
-* Both bookshelf types now drop without silk touch. ender chests too
-* Lapis completely removed from generation as it has no unique function
-* Gunpowder can be crafted with glowstone dust and coal/charcoal
-* In creative mode inventory, right click an item with enchanted book to quickly apply enchantment
-* Coyote Bite. Entities can be attacked for a few ticks after they leave your crosshair.
-* Chiseled Bookshelf Peeking, display the item in the slot you're looking at.
+### Goat Horn Enchantments
+- **Shriek:** Emits a sonically charged shriek and spreads skulk on kill.  
+- **Return:** Teleports you back to a previously set location after 3 seconds. Interrupted by movement or damage. Use while crouching to set the location.
+
+---
+
+## Enchanted Book Locations
+
+Different types of enchanted books are guaranteed to spawn in specific structures:
+
+| Enchantment Type | Structure |
+|------------------|------------|
+| Helmet | Nether Fortresses |
+| Chestplate | Trial Chambers |
+| Leggings | Ancient Cities |
+| Boots | Desert Pyramids |
+| Sword | Dungeons |
+| Bow | Jungle Pyramids |
+| Crossbow | Pillager Outposts |
+| Trident | Ocean Ruins |
+| Mace | Trial Chambers (Ominous Vault) |
+| Mining Tool | Ruined Portals |
+| Pickaxe | Mineshafts |
+| Axe | Bastions |
+| Shovel | Buried Treasure Chests |
+| Hoe | Village Houses |
+| Fishing Rod | Shipwrecks |
+
+---
+
+## Other Changes
+
+- Bookshelves are renamed to **Decorative Bookshelves**, while **Chiseled Bookshelves** are now just **Bookshelves**.  
+- Both bookshelf types and **Ender Chests** now drop without Silk Touch.  
+- **Lapis** is completely removed from world generation (no longer has a unique function).  
+- **Gunpowder** can be crafted with **Glowstone Dust** and **Coal/Charcoal**.  
+- In **Creative Mode**, right-click an item with an Enchanted Book to quickly apply the enchantment.  
+- **Coyote Bite:** Entities can be attacked for a few ticks after leaving your crosshair.  
+- **Chiseled Bookshelf Peeking:** Displays the item in the slot you’re looking at.
