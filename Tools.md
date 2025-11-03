@@ -14,3 +14,13 @@ Campfire Stacking
 * Campfire smoke travels higher depending on how many other campfires are adjacent to the source campfire.
 
 Elytras have their own special enchants, see in the enchanting page.
+
+### Drift Leggings
+
+Drift Leggings are a type of leggings made from Drift Jelly bottles which you get from Drifters in the end, and Nebulite which is found in the end aswell. 
+
+Armor
+* They match diamond leggings in durability and armor toughness but provide the same protection level as chainmail leggings. 
+
+Abilities
+* Grant increased speed, safe fall distance, lower gravity, and reduced air resistance.
