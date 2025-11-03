@@ -1,7 +1,7 @@
 # Tools
 There are several types of tools and changes to vanilla tools.
 
-### Elytras:
+### Elytras
 Elytras are in line with other transport systems in Minecraft while expanding on their capabilities.
 
 **Updrafts**
@@ -24,3 +24,6 @@ Drift Leggings are a type of leggings made from Drift Jelly bottles which you ge
 
 **Abilities**
 * Grant increased speed, safe fall distance, lower gravity, and reduced air resistance.
+
+### Mirror
+Mirrors are tools used for teleporting to. They use Nebulite for fuel, and are obtained from vaults in End Cities.
