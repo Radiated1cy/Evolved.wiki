@@ -1,6 +1,15 @@
 # Tools
 There are several types of tools and changes to vanilla tools.
 
+### Wildfire Crown
+Wildfire crown is a helmet that is obtained by killing a wildfire and using the crown shards to create the crown.
+
+**Armor**
+* It has the same protection as Diamond and Netherite armor, but less armor toughness and no knockback reduction.
+
+**Abilities**
+* Provides fire protection.
+
 ### Elytras
 Elytras are in line with other transport systems in Minecraft while expanding on their capabilities.
 
