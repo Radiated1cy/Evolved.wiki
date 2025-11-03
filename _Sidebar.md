@@ -16,3 +16,6 @@
 * [The Nether](https://github.com/Radiated1cy/Evolved/wiki/The-Nether)
 * [The End](https://github.com/Radiated1cy/Evolved/wiki/The-End)
 
+### Other
+* [Performance](https://github.com/Radiated1cy/Evolved/wiki/Performance)
+
