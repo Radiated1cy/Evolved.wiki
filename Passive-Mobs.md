@@ -204,10 +204,17 @@
   - **Variants:** None
 
 - **Squid**  
-  - **Spawn:** Oceans, rivers  
-  - **Taming/Breeding:** Not tameable or breedable  
-  - **Behavior:** Passive  
-  - **Abilities:** Shoots ink when attacked  
+   - **Spawn:** Oceans, rivers  
+   - **Taming/Breeding:** Not tameable or breedable  
+   - **Behavior:** Passive  
+   - **Abilities:** Shoots ink when attacked  
+   - **Variants:** None
+
+- **Strider**
+  - **Spawn:** Lava seas in the Nether
+  - **Taming/Breeding:** Tameable by riding; breedable with warped fungus
+  - **Behavior:** Passive
+  - **Abilities:** Can be saddled and ridden; walks on lava; immune to fire damage
   - **Variants:** None
 
 - **Tropical Fish**  
