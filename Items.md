@@ -1,3 +1,6 @@
+# Items
+There are several types of items and changes to vanilla items. This will only discuss new items/any changes to old items.
+
 ### Bubble Blower
 Blows bubbles.
 
