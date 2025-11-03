@@ -14,4 +14,4 @@
 ### Dimensions
 * [The Overworld]
 * [The Nether]
-* [The End]
+* [The End](https://github.com/Radiated1cy/Evolved/wiki/The-End)
