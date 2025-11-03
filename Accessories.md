@@ -1,33 +1,58 @@
 # Accessories
-Accessories are items/tools that can be placed in a special slot to do something. They can be accessed by the button in the inventory above the player.
 
-### List of accessories
-**Elytras**
-* Functions as normal, but now can be worn with chestplate
+Accessories are **special items or tools** that can be equipped in dedicated slots to provide unique effects or utility.  
+They can be accessed through the **Accessory Menu**, which is opened using the **button above the player’s inventory**.
 
-**Compasses**
-* Display biome, direction, cords on HUD.
+---
 
-**Clocks**
-* Display time on HUD.
+### List of Accessories
 
-**Spyglasses**
-* Allow the player to use the C key to zoom. (configurable key bind)
+**Elytras**  
+* Function as normal Elytras, but can now be **worn alongside a chestplate**.
 
-**Shulker boxes**
-* Store shulker.
+---
 
-**Necklaces**
-* All necklace types go here.
+**Compasses**  
+* Display the **biome**, **direction**, and **coordinates** on the **HUD** when equipped.
 
-**Quivers**
-* Allows the player to store arrows without taking up space.
+---
 
-**Keys**
-* Allows player to unlock linked key blocks by right clicking.
+**Clocks**  
+* Display the **current time** on the **HUD**.
 
-Lanterns
-* Lanterns can be placed in belt slot, lanterns will sit on hip and light up area.
+---
 
-Totems
-* All totems can go in the charm slot, function as normal.
+**Spyglasses**  
+* Allow the player to **zoom in** using the **C key** *(configurable in key binds)*.
+
+---
+
+**Shulker Boxes**  
+* Provide **portable storage** by allowing the player to **store items directly from the accessory slot**.
+
+---
+
+**Necklaces**  
+* All types of **necklaces** are equipped here, each granting unique effects depending on the type.
+
+---
+
+**Quivers**  
+* Allow the player to **store arrows** without taking up regular inventory space.
+
+---
+
+**Keys**  
+* Allow the player to **unlock linked Lock Blocks** by **right-clicking** while equipped.
+
+---
+
+**Lanterns**  
+* Can be placed in the **belt slot**.  
+  When equipped, **lanterns rest on your hip** and **illuminate the surrounding area**.
+
+---
+
+**Totems**  
+* All **totems** can be placed in the **charm slot** and **function as normal**, activating when their conditions are met.
+
