@@ -3,6 +3,7 @@
 ### Mechanics
 * [Enchanting](https://github.com/Radiated1cy/Evolved/wiki/Enchanting)
 * [Accessories](https://github.com/Radiated1cy/Evolved/wiki/Accessories)
+* [Day and Night Cycle](https://github.com/Radiated1cy/Evolved/wiki/Day-and-Night-Cycle)
 
 ### Items/Tools/Armor
 * [Tools](https://github.com/Radiated1cy/Evolved/wiki/Tools)
