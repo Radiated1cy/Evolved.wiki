@@ -15,3 +15,8 @@
 * [The Overworld](https://github.com/Radiated1cy/Evolved/wiki/The-Overworld)
 * [The Nether](https://github.com/Radiated1cy/Evolved/wiki/The-Nether)
 * [The End](https://github.com/Radiated1cy/Evolved/wiki/The-End)
+
+### Mobs
+* [Passive]
+* [Neutral]
+* [Hostile]
