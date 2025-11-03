@@ -7,6 +7,14 @@ A totem that triggers on low health, freezes nearby attackers.
 ### Totem of illusion
 A totem that triggers on low health, makes the player invisible and creates clones of the player.
 
+### Pearl Necklace
+A necklace that provides water buffs, has different levels.
+
+**Abilities**
+* Increases swim speed
+* Reduces drowned detection range
+* Reduces guardian detection range
+
 ### Wildfire Crown
 Wildfire crown is a helmet that is obtained by killing a wildfire and using the crown shards to create the crown.
 
