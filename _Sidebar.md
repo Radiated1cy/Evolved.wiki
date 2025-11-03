@@ -17,6 +17,6 @@
 * [The End](https://github.com/Radiated1cy/Evolved/wiki/The-End)
 
 ### Mobs
-* [Passive]
+* [Passive](https://github.com/Radiated1cy/Evolved/wiki/Passive-Mobs)
 * [Neutral](https://github.com/Radiated1cy/Evolved/wiki/Neutral-Mobs)
 * [Hostile](https://github.com/Radiated1cy/Evolved/wiki/Hostile-Mobs)
