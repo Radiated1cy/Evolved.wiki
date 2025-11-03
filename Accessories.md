@@ -8,7 +8,7 @@ They can be accessed through the **Accessory Menu**, which is opened using the *
 ### List of Accessories
 
 **Elytras**  
-* Function as normal Elytras, but can now be **worn alongside a chestplate**.
+* Function as normal, but can now be **worn alongside a chestplate**.
 
 ---
 
