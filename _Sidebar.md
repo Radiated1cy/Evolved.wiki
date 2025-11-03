@@ -7,4 +7,4 @@
 ### Items/Tools/Armor
 * [Tools](https://github.com/Radiated1cy/Evolved/wiki/Tools)
 * [Armor](https://github.com/Radiated1cy/Evolved/wiki/Armor)
-* [Items]
+* [Items](https://github.com/Radiated1cy/Evolved/wiki/Items)
