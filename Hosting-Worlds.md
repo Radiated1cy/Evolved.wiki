@@ -14,7 +14,7 @@ This is ideal for players who want a **quick and easy way to play with friends**
 
 ### How to Use It
 1. Add your friend via the **friend screen** in the multiplayer menu  
-<img width="1788" height="300" alt="Screenshot 2025-11-03 at 9 49 15 AM" src="https://github.com/user-attachments/assets/d1c4a2a0-76a4-42cc-8426-569e0c47b852" />
+<img width="1788" height="400" alt="Screenshot 2025-11-03 at 9 49 15 AM" src="https://github.com/user-attachments/assets/d1c4a2a0-76a4-42cc-8426-569e0c47b852" />
 
 2. Create a world and **click "Open to Friends"** in-game  
 
