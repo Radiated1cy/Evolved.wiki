@@ -1,45 +1,65 @@
 # Armor
-There are several types of armor and changes to vanilla armors. This will only discuss new armors/any changes to old armor.
+
+There are several types of new armor and some changes to vanilla armors.  
+This page covers **new armor sets** and **any modifications to existing ones**.
+
+---
 
 ### Barbaric Helmet
-A helmet that warriors wear.
 
-**Armor**
-* Provides the same armor as iron but no armor toughness.
-* Provides a slight amount of knockback resistance.
+A helmet worn by fierce warriors.
 
-**Abilities**
-* Damage makes you stronger.
+**Armor:**
+- Provides the same protection as **Iron Armor**, but **no armor toughness**
+- Grants a small amount of **knockback resistance**
+
+**Abilities:**
+- Taking **damage makes you stronger**
+
+---
 
 ### Wildfire Crown
-Wildfire crown is a helmet that is obtained by killing a wildfire and using the crown shards to create the crown.
 
-**Armor**
-* It has the same protection as Diamond and Netherite armor, but less armor toughness and no knockback reduction.
+The **Wildfire Crown** is a special helmet obtained by **defeating a Wildfire** and crafting it using **Crown Shards** dropped from the boss.
 
-**Abilities**
-* Provides fire protection.
+**Armor:**
+- Offers the same protection as **Diamond** and **Netherite Armor**
+- Has **less armor toughness** and **no knockback reduction**
+
+**Abilities:**
+- Grants **fire protection**
+
+---
 
 ### Drift Leggings
 
-Drift Leggings are a type of leggings made from Drift Jelly bottles which you get from Drifters in the end, and Nebulite which is found in the end aswell. 
+**Drift Leggings** are crafted using **Drift Jelly Bottles** dropped by **Drifters** in the End, and **Nebulite**, a material also found in the End.
 
-**Armor**
-* They match diamond leggings in durability and armor toughness but provide the same protection level as chainmail leggings. 
+**Armor:**
+- Match **Diamond Leggings** in durability and toughness  
+- Provide the same **protection level** as **Chainmail Leggings**
 
-**Abilities**
-* Grant increased speed, safe fall distance, lower gravity, and reduced air resistance.
+**Abilities:**
+- Increase **movement speed**
+- Extend **safe fall distance**
+- Reduce **gravity** and **air resistance**
+
+---
 
 ### Elytras
-Elytras are in line with other transport systems in Minecraft while expanding on their capabilities. They can be placed in the cape slot in the accessory screen.
 
-**Updrafts**
-* Players may crouch on a campfire with an Elytra equipped for one second to launch vertically into the air when released. They're also boosted upward while flying over a campfire.
+Elytras now function as part of the **transportation system**, with new mechanics and features.  
+They can be equipped in the **cape slot** in the **accessory screen**.
 
-**Firework Contrails**
-* Fireworks may no longer be used for speed boosts - they instead leaving a lingering trail, purely for cosmetic purposes.
+**Updrafts:**
+- Crouch on a **campfire** for one second while wearing an Elytra to launch **vertically** into the air when released  
+- Gain a small **boost upward** while flying over a campfire
 
-**Campfire Stacking**
-* Campfire smoke travels higher depending on how many other campfires are adjacent to the source campfire.
+**Firework Contrails:**
+- **Fireworks** no longer give speed boosts  
+- Instead, they leave a **lingering trail** for **cosmetic effect**
 
-Elytras have their own special enchants, see in the enchanting page.
+**Campfire Stacking:**
+- **Campfire smoke** rises higher when **multiple campfires** are placed next to each other
+
+Elytras have their **own unique enchantments** — see the **[Enchanting Page](https://github.com/Radiated1cy/Evolved/wiki/Enchanting)** for details.
