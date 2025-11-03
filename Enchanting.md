@@ -1,6 +1,6 @@
 # Enchanting System
 
-The enchant system includes 40 unique and fun enchants.
+The enchant system includes 41 unique and fun enchants.
 
 Most vanilla enchants no longer exist. Makes choosing your enchantments more fun and engaging by replacing many of the stat change enchantments with enchantments that grant the player unique abilities.
 
@@ -23,80 +23,81 @@ Enchantments now appear as "locked" in the enchantment table, until it's corresp
 
 ### List of enchants
 
-Helmet Enchantments:
+**Helmet Enchantments:**
 * Assimilation: Automatically consumes food when you're hungry, prioritizing off hand. Food and drinks are consumed faster.
 * Perception: Increases visibility in the dark and causes mobs to be seen through walls.
 * Veil: Decreases monster detection range and hides your name behind walls.
 
-Chestplate Enchantments:
+**Chestplate Enchantments:**
 * Adrenaline: Increases movement speed and reduces damage taken proportional to missing health.
 * Amphibious: Increases underwater mining and movement speed. Decreases air consumption underwater and time spent on fire. Immediately extinguishes you and allows usage of Riptide for some time after leaving water.
 * Strafe: Pressing Left Shift (configurable) launches you in your movement direction.
 * Wardenspine: Harms and blinds attackers and greatly decreases damage taken from behind.
 
-Leggings Enchantments:
+**Leggings Enchantments:**
 * Dash: Pressing Left Control (configurable) in the air launches you forward.
 * Gale: Allows you to jump more times in the air. Holding Space (configurable) allows you to briefly glide.
 * Slide: Holding Left Control (configurable) while grounded causes you to slide constantly. Pressing Left Control (configurable) in the air causes you to slam towards the ground, knocking back mobs and negating fall damage.
 
-Boots Enchantments:
+**Boots Enchantments:**
 * Buoy: Causes you to walk on fluids, descending via sneaking. Holding jump while submerged rapidly propels you upwards. Prevents floating. Grants a speed boost for some time after leaving water.
 * Bouncy: Negates fall damage. Launches you upwards upon landing while not sneaking. Sneaking while grounded will charge a super jump.
 * Sticky: Allows sliding down and jumping off walls. Leaves a trail of honey where you walk that slows mobs.
 * Skates: Increases velocity and slipperiness on ice. 
 
-Elytra Enchantments:
+**Elytra Enchantments:**
 * Smokestack: Allows the player to store boosts while crouching on campfires, consuming them with the jump key while flying for a burst of speed.
 * Cloudskipper: Horizontal drag is reduced depending on the player's altitude, allowing them to glide for much longer and at much higher speeds while above the cloud layer.
 * Rebound: Holding jump button while gliding will rebound you into the air.
 
-Sword Enchantments:
+**Sword Enchantments:**
 * Berserk: Increases damage dealt proportional to missing health.
 * Frostbite: Freezes attacked mobs. When killed, turns them into ice statues that can be moved or shattered, launching ice shards that freeze other mobs.
 
-Bow Enchantments:
+**Bow Enchantments:**
 * Chaos: Gives arrows a random negative potion effect, or positive if sneaking.
 * Delay: Arrows will pause after shooting, building up damage over time. Can be launched prematurely by punching, and additionally redirected by sneaking.
 * Phasing: Causes arrows to have no gravity and phase through blocks, upon which they regain gravity.
 
-Crossbow Enchantments:
+**Crossbow Enchantments:**
 * Brimstone: Fires a piercing laser that ignores armor and increases damage with charge and distance. Costs health to fire.
 * Scatter: Allows Amethyst Shards to be loaded which explode into a burst of projectiles.
 * Torch: Allows rapid loading of Torches that ignite shot mobs. Torches that land on a block will be placed if fired while sneaking. The Crossbow can only load Torches.
 
-Trident Enchantments:
+**Trident Enchantments:**
 * Leech: Regenerates health when dealing damage. Thrown Tridents will temporarily stick to mobs and deal damage.
 * Warp: Teleports you to the location of the Trident if it didn't hit a mob.
+* Channeling: Strikes lightning on target during rain or thunder.
 
-Mace Enchantments:
+**Mace Enchantments:**
 * Meteor: Causes smash attacks to ignite attacked mobs and pull them down. Allows charging to launch you upwards, damaging and igniting nearby mobs.
 * Thunderstruck: Direct attacks chain to nearby mobs. Allows charging to launch you forward and briefly float. Punching while floating causes you to dash forward and smash into the ground.
 * Wind burst: Causes smash attacks to launch you upwards. Using launches a wind charge.
 
-Mining Tool Enchantments:
+**Mining Tool Enchantments:**
 * Molten: Smelts mined blocks. Disabled while sneaking.
 * Displace: Breaks effective blocks in a 3x3 area. Excludes ores. Teleports targets randomly on hit.
 * Silk Touch: Causes certain blocks to drop themselves.
 
-Pickaxe Enchantments:
+**Pickaxe Enchantments:**
 * Extracting: Extracts materials from connected ores, leaving the stone behind. Disabled while sneaking.
 
-Axe Enchantments:
+**Axe Enchantments:**
 * Beheading: Slain mobs and players have a chance to drop their head.
 * Lumberjack: Connected logs will also be destroyed. Disabled while sneaking.
 
-Shovel Enchantments:
+**Shovel Enchantments:**
 * Bury: Using on a mob will bury it if the ground below is soft enough.
 * Scooping: Deals extra damage and increases mob loot drops.
 
-Hoe Enchantments:
+**Hoe Enchantments:**
 * Apex: Deals extra damage. Attacking from a distance always results in a critical hit.
 
-Fishing Rod Enchantments:
+**Fishing Rod Enchantments:**
 * Disarm: Steals or disables a latched entity's held item.
 * Grapple: Allows the Fishing Bobber to latch onto blocks. Launches you towards that block upon release. Reels in entities with more strength.
 
-Goat Horn Enchantments:
+**Goat Horn Enchantments:**
 * Shriek: Lets out a sonically-charged shriek. Spreads skulk on kill.
 * Return: Teleport back to a previously set location after 3 seconds. Interrupted by movement or damage taken. Use while crouching to set location.
 
