@@ -372,6 +372,24 @@ The **Overworld** is a richly detailed and dynamic, each biome features its own 
   - Fights in groups when provoked but forgives when fed   
 - **Variants:** None
 
+**Ghost**  
+- **Spawn:** Birch, dark oak, and oak forests at night  
+- **Taming/Breeding:** Tameable with glow berries  
+- **Behavior:** Neutral until tamed  
+- **Abilities:**  
+  - When holding torches, seeks out dark areas and places torches to light them  
+  - When holding a totem of undying, it activates automatically if the player dies  
+  - When given an enchanted item, removes a random enchantment and grants experience to the player (similar to a grindstone)  
+- **Variants:** None  
+
+**Mini Ghost**  
+- **Spawn:** Dark oak forests, swamps, and flower fields at night  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Passive  
+- **Abilities:**  
+  - Seeks out saplings and replants them  
+  - Hides underground during the daytime, disguising itself as a plant  
+- **Variants:** None  
 
 
 
