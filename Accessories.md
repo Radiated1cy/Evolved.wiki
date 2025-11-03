@@ -1,5 +1,5 @@
 # Accessories
-Accessories are items/tools that can be placed in a special slot to do something. 
+Accessories are items/tools that can be placed in a special slot to do something. They can be accessed by the button in the inventory above the player.
 
 ### List of accessories
 **Elytras**
