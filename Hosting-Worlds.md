@@ -14,12 +14,13 @@ This is ideal for players who want a **quick and easy way to play with friends**
 
 ### How to Use It
 1. Add your friend via the **friend screen** in the multiplayer menu  
-<img width="1788" height="400" alt="Screenshot 2025-11-03 at 9 49 15 AM" src="https://github.com/user-attachments/assets/d1c4a2a0-76a4-42cc-8426-569e0c47b852" />
+<img width="1788" height="411" alt="Screenshot 2025-11-03 at 9 49 15 AM" src="https://github.com/user-attachments/assets/d1c4a2a0-76a4-42cc-8426-569e0c47b852" />
 
 2. Create a world and **click "Open to Friends"** in-game  
+<img width="1788" height="411" alt="Screenshot 2025-11-03 at 9 53 47 AM" src="https://github.com/user-attachments/assets/dde6d298-a21a-46bf-a9bd-05f014905934" />
 
 3. You should appear in the **Friends tab** of multiplayer.  
-   - If not, use the command `/worldhost` to get the **IP address** for friends to connect  
+   - If not, use the command `/worldhost ip` to get the **IP address** for friends to connect  
 
 4. If a direct connection fails, the mod will **automatically use the proxy system** to allow connections
 
