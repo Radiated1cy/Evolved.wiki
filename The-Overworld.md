@@ -635,6 +635,14 @@ The **Overworld** is a richly detailed and dynamic, each biome features its own 
   - Turns into cow when sheared  
 - **Variants:** Red and brown
 
+**Creeper**  
+- **Spawn:** Overworld, on solid blocks with low light, except mushroom fields and deep dark  
+- **Taming/Breeding:** Cannot be tamed or bred  
+- **Behavior:** Hostile  
+- **Abilities:**  
+  - Silently approaches players and explodes when close  
+  - Explosion destroys blocks and damages entities  
+- **Variants:** Normal and charged (lightning-struck, larger explosion)
 
 
 
