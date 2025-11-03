@@ -1,70 +1,122 @@
 # Items
-There are several types of items and changes to vanilla items. This will only discuss new items/any changes to old items.
+
+There are several types of new items and changes to existing vanilla items.  
+This page covers **new items** and **any modified versions** of existing ones.
+
+---
 
 ### Bubble Blower
-Blows bubbles.
+A playful tool that **blows bubbles** into the air.
+
+---
 
 ### Key
-Locks lock block.
+Used to **lock and unlock Lock Blocks**.
+
+---
 
 ### Slingshot
-Launches blocks in direction pointed.
+Can **launch blocks** in the direction you are facing.
+
+---
 
 ### Confetti Popper
-Explodes confetti.
+A small item that **explodes with colorful confetti** when used.
+
+---
 
 ### Flute
-Plays a random song.
+A item that **plays a random song** each time it’s used.
+
+---
 
 ### Altimeter
-Allows you to track how high you are.
+A item that **shows your current height (Y-level)**.
+
+---
 
 ### Quiver
-Provides arrow storage. Can be placed in accessory slot quiver.
+Provides **extra arrow storage**.  
+Can be placed in the **accessory slot** labeled *Quiver*.
+
+---
 
 ### Lunch Basket
-Stores food.
+Used to **store food items** for easy access on the go.
+
+---
 
 ### Wrench
-Rotates blocks in a direction.
+Allows you to **rotate blocks** in a chosen direction.
 
-### Totem of freezing
-A totem that triggers on low health, freezes nearby attackers.
+---
 
-### Totem of illusion
-A totem that triggers on low health, makes the player invisible and creates clones of the player.
+### Totem of Freezing
+A defensive totem that **activates when your health is low**,  
+**freezing nearby attackers** to protect you.
+
+---
+
+### Totem of Illusion
+A magical totem that **activates on low health**,  
+making the player **invisible** and creating **illusory clones**.
+
+---
 
 ### Pearl Necklace
-A necklace that provides water buffs, has different levels.
+A wearable accessory that provides **water-related buffs**.  
+It comes in **multiple levels** of strength.
 
-**Abilities**
-* Increases swim speed
-* Reduces drowned detection range
-* Reduces guardian detection range
+**Abilities:**
+- Increases **swim speed**  
+- Reduces **Drowned detection range**  
+- Reduces **Guardian detection range**
+
+---
 
 ### Cannon
-Shoots cannonballs in the direction and angle the player chooses. Can be placed in boats.
+Fires **cannonballs** in the direction and angle the player sets.  
+Can also be **mounted on boats**.
+
+---
 
 ### Sled
-Allows sledding in snow, wolves can be attached to go faster.
+Allows **sledding over snow**.  
+**Wolves** can be attached to **increase speed**.
+
+---
 
 ### Bombs
-Explodes things upon being thrown, has many variants.
+Throwable explosives that **detonate on impact**.  
+They come in **multiple variants**, each with different effects.
+
+---
 
 ### Chalk
-Writes chalk on block face.
+Used to **draw markings on block faces**.
+
+---
 
 ### Compass
-Can be placed in accessory slot to biome, direction, cords on HUD.
+Can be placed in the **accessory slot** to display **biome, direction, and coordinates** on the **HUD**.
+
+---
 
 ### Spyglass
-Can be placed in accessory slot to use as zoom with c.
+Can be placed in the **accessory slot** to **zoom in** using the **C key**.
+
+---
 
 ### Clock
-Can be placed in accessory slot to display time on HUD.
+Can be placed in the **accessory slot** to **show the current time** on the **HUD**.
+
+---
 
 ### Lanterns
-Can be placed in accessory slot belt, lanterns will sit on hip and light up area.
+Can be placed in the **accessory belt slot**.  
+When equipped, **lanterns hang from your hip** and **light up nearby areas**.
 
-### Shulker boxes
-Can be placed in accessory slot shulker box.
+---
+
+### Shulker Boxes
+Can be placed in the **accessory slot** labeled *Shulker Box* for **portable storage access**.
