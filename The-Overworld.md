@@ -391,5 +391,76 @@ The **Overworld** is a richly detailed and dynamic, each biome features its own 
   - Hides underground during the daytime, disguising itself as a plant  
 - **Variants:** None  
 
+**Axolotl**  
+- **Spawn:** Lush caves, in water on clay blocks  
+- **Taming/Breeding:** Breedable with tropical fish (bucket)  
+- **Behavior:** Passive, attacks aquatic mobs  
+- **Abilities:** Can play dead to regenerate health; assists player in underwater combat  
+- **Variants:** Leucistic (pink), Wild (brown), Gold, Cyan, Blue (rare)
+
+**Bat**  
+- **Spawn:** Dark areas underground (caves)  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Passive  
+- **Abilities:** Flies and hangs upside down  
+- **Variants:** None
+
+**Cod**  
+- **Spawn:** Oceans, rivers  
+- **Taming/Breeding:** Can be picked up with a bucket  
+- **Behavior:** Passive  
+- **Abilities:** None  
+- **Variants:** None
+
+**Dolphin**  
+- **Spawn:** Oceans (except frozen and warm)  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Neutral  
+- **Abilities:** Guides players to buried treasure when fed raw cod or salmon; jumps out of water  
+- **Variants:** None
+
+**Glow Squid**  
+- **Spawn:** Underground water pools below Y=30  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Passive  
+- **Abilities:** Emits glowing particles  
+- **Variants:** None
+
+**Pufferfish**  
+- **Spawn:** Warm oceans  
+- **Taming/Breeding:** Can be picked up with a bucket  
+- **Behavior:** Passive  
+- **Abilities:** Inflates and poisons nearby mobs  
+- **Variants:** None
+
+**Salmon**  
+- **Spawn:** Rivers, oceans (cold and frozen)  
+- **Taming/Breeding:** Can be picked up with a bucket  
+- **Behavior:** Passive  
+- **Abilities:** None  
+- **Variants:** None
+
+**Squid**  
+- **Spawn:** Oceans, rivers  
+- **Taming/Breeding:** Not tameable or breedable  
+- **Behavior:** Passive  
+- **Abilities:** Shoots ink when attacked  
+- **Variants:** None
+
+**Tropical Fish**  
+- **Spawn:** Warm oceans (especially coral reefs), lukewarm oceans, lush caves, mangrove swamps  
+- **Taming/Breeding:** Can be picked up with a bucket  
+- **Behavior:** Passive  
+- **Abilities:** Used to breed axolotls (bucket only); highly decorative; despawn naturally unless placed from bucket  
+- **Variants:** Over 2,700 possible variants (patterns, shapes, colors)
+
+**Turtle**  
+- **Spawn:** Beaches  
+- **Taming/Breeding:** Breedable with seagrass  
+- **Behavior:** Passive  
+- **Abilities:** Lays eggs on sand; baby turtles drop scutes  
+- **Variants:** None
+
+
 
 
