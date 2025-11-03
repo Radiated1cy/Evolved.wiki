@@ -34,38 +34,45 @@
   - **Behavior:** Neutral  
   - **Abilities:** Rams mobs and players; can jump high  
   - **Variants:** Screaming
-
-- **Goose**  
+### **Goose**  
   - **Spawn:** Rivers  
   - **Taming/Breeding:** Breedable with seeds; tameable with kelp or seagrass  
   - **Behavior:** Neutral; defends itself and allies when attacked  
   - **Abilities:** Attacks alongside player; can be commanded to sit; fights in groups  
   - **Variants:** None
 
-- **Iron Golem**  
+### **Iron Golem**  
   - **Spawn:** Villages (naturally or player-built)  
   - **Taming/Breeding:** Cannot be tamed or bred  
   - **Behavior:** Neutral (attacks hostile mobs)  
   - **Abilities:** Protects villagers; can be repaired with iron ingots  
   - **Variants:** None
 
-- **Jumping Spider**  
+### **Jumping Spider**  
   - **Spawn:** Overworld  
   - **Taming/Breeding:** Tameable with dragonfly wings  
   - **Behavior:** Neutral when tamed  
   - **Abilities:** Protects player; drops jumping spider silk  
   - **Variants:** None
 
-- **Llama**  
+### **Llama**  
   - **Spawn:** Windswept hills, savanna plateaus, and with wandering traders  
   - **Taming/Breeding:** Tameable by riding; breedable with hay bales  
   - **Behavior:** Neutral  
   - **Abilities:** Can be equipped with carpet and chest; spits at attackers; forms caravans  
   - **Variants:** Four color variants
 
-- **Wolf**  
+### **Wolf**  
   - **Spawn:** Forests, taigas  
   - **Taming/Breeding:** Tameable with bones; breedable  
   - **Behavior:** Neutral until attacked or tamed  
   - **Abilities:** Protects player when tamed  
   - **Variants:** All default 1.20.5 types and custom breeds
+
+### **Zombified Piglin**
+
+* **Spawn:** Nether (naturally spawned)
+* **Taming/Breeding:** Not tameable or breedable
+* **Behavior:** Neutral (attacks if provoked)
+* **Abilities:** Drops gold nuggets and rotten flesh; attacks in groups when angered
+* **Variants:** None
